@@ -1,0 +1,9 @@
+{
+  "name": "24み Dashboard",
+  "short_name": "24み",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#181818",
+  "theme_color": "#181818",
+  "icons": []
+}
